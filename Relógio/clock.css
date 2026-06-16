@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+/* Importa a fonte externa para o projeto */
+
+* {
+    /* Zera toda a formatação que vem por padrão na página */
+    margin: 0;
+    padding: 0;
+    font-family: 'Open Sans', sans-serif;
+}
+
+body {
+    height: 100vh;
+    /* Cobre a altura da tela inteira */
+    background: linear-gradient(250deg, rgb(204, 0, 255), rgb(0, 183, 255), rgb(0, 4, 255));
+    display: flex;
+    /* Alinha todos os elementos no centro, um do lado do outro */
+    align-items: center;
+    justify-content: center;
+}
+
+.relogio {
+    /* Configuração do contorno do relógio */
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 200px;
+    width: 550px;
+    background: transparent;
+    border-radius: 3px;
+    box-shadow: 0px 8px 10px rgba(0, 0, 0, .5);
+}
+
+.relogio div {
+    /* Configura os quadrados do contorno */
+    height: 170px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    /* Alinha os elementos para que fiquem um em baixo do outro */
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    background: rgba(5, 5, 5, 0.719);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0, .7);
+    border-radius: 7px;
+    letter-spacing: 3px;
+}
+
+.relogio span {
+    font-weight: bolder;
+    /* Engrossa o tamanho da fonte, similar ao negrito */
+    font-size: 60px;
+}
+
+.relogio span.tempo {
+    font-size: 10px;
+}
